@@ -24,11 +24,11 @@ jobs:
         run: python -m pip install pyinstaller
 
       - name: Build File Finder
-        working-directory: "File Finder"
         run: python -m PyInstaller --noconfirm --clean --onedir --windowed --name "File Finder" main.py
 
       - name: Upload application
         uses: actions/upload-artifact@v4
         with:
           name: File-Finder-Windows-x64
-          path: "File Finder/dist/File Finder/"
+          path: "dist/File Finder/"
+          if-no-files-found: error
