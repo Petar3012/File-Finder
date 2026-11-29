@@ -42,9 +42,9 @@ class Finder(tk.Tk):
         return e
 
     def make_ui(self):
-        tk.Label(self,text='FILE FINDER',font=('Courier New',16,'bold'),
+        tk.Label(self,text='    FILE FINDER',font=('Courier New',16,'bold'),
                  bg=BLUE,fg='white',anchor='w',relief='raised',bd=2,pady=5).pack(fill='x',padx=8,pady=8)
-        tk.Label(self,text='Windows file search utility  |  Python / Tkinter',anchor='w').pack(fill='x',padx=10)
+        tk.Label(self,text='Windows file search utility',anchor='w').pack(fill='x',padx=10)
         a=tk.LabelFrame(self,text=' Search criteria ',padx=5,pady=5,bd=2,relief='groove')
         a.pack(fill='x',padx=8,pady=5)
         a.columnconfigure(1,weight=3); a.columnconfigure(3,weight=1)
